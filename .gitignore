@@ -9,6 +9,7 @@ instance
 .AppleDouble
 .LSOverride
 Icon
+.DS_Store
 # and thumbnails
 ._*
 
